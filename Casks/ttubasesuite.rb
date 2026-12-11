@@ -1,6 +1,6 @@
 cask "ttubasesuite" do
-  version "20.00.41.00,2026-11"
-  sha256 "664815d01f77e99ba0ebac4fe7f9491751ac0b8722f01bcff8a4ac8f00ac9540"
+  version "20.00.42.00,2026-12"
+  sha256 "1278347d370a85e193173231cd60480a39bb7611706c52d247b220b93e9021d3"
 
   url "https://downloads.teradata.com/sites/default/files/#{version.csv.second}/TeradataToolsAndUtilities-macosx-brew-#{version.csv.first}.tar"
   name "Teradata Tools and Utilities"
